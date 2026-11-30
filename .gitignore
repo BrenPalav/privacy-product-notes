@@ -1,0 +1,8 @@
+# Never commit secrets or wallet data
+.env
+.env.*
+*.mnemonic
+*seed*
+*wallet*.json
+node_modules/
+.DS_Store

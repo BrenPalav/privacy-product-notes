@@ -1,0 +1,11 @@
+pragma language_version 0.28;
+import CompactStandardLibrary;
+
+witness miEdad(): Uint<8>;
+
+export ledger mayoresVerificados: Counter;
+
+export circuit verificarMayor(): [] {
+  assert(miEdad() >= 18, "Menor de edad");
+  mayoresVerificados.increment(1);
+}

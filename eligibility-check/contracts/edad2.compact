@@ -1,0 +1,11 @@
+pragma language_version 0.28;
+import CompactStandardLibrary;
+
+witness esMayor(): Boolean;
+
+export ledger mayoresVerificados: Counter;
+
+export circuit verificarMayor(): [] {
+  assert(esMayor() == true, "Menor de edad");
+  mayoresVerificados.increment(1);
+}
