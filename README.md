@@ -10,6 +10,7 @@ These notes are my own product work, written while studying Midnight and other p
 |---|---|
 | [selective-disclosure/mps-0043-product-view.md](selective-disclosure/mps-0043-product-view.md) | A product view of MPS-0043 (disclosure to a chosen party): the problem, who has it, the gap and how other networks handle it. |
 | [selective-disclosure/zama-fhevm-note.md](selective-disclosure/zama-fhevm-note.md) | The same problem mapped to Zama's fhEVM access control. |
+| [selective-disclosure/aztec-note.md](selective-disclosure/aztec-note.md) | The same problem mapped to Aztec's viewing keys and note delivery. |
 | [eligibility-check/use-case.md](eligibility-check/use-case.md) | A use case: a trading venue confirms a user is of legal age and not in a restricted country, without seeing their documents. |
 | [eligibility-check/contracts](eligibility-check/contracts) | Two small Compact contracts I wrote to compare circuit sizes, plus what I measured on Midnight's Preview network. |
 

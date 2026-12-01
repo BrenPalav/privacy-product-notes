@@ -60,7 +60,7 @@ So the first product decision is priority, before any design.
 ## 8. How others handle it (first pass)
 
 - **Zcash:** the same coarse, whole-account viewing key.
-- **Aztec:** the viewing key is also coarse; community demos prove facts without revealing data.
+- **Aztec:** the incoming viewing key is also coarse: it covers every note the account receives, in every app, and cannot be rotated. A contract can deliver a copy of one note to a chosen party, such as an auditor, but the developer decides this when the note is created and the copy is permanent. See [aztec-note.md](aztec-note.md).
 - **Zama:** user decryption can be delegated with an expiry date and revoked, but a delegation covers a whole contract, and direct access grants are permanent. See [zama-fhevm-note.md](zama-fhevm-note.md).
 
 One limit applies to everyone: what was already read cannot be un-read. Revocation only cuts future access.
