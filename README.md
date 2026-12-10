@@ -1,8 +1,8 @@
 # Privacy product notes
 
-Product notes on privacy in blockchains: selective disclosure, private eligibility checks and how different networks handle them.
+Product notes on privacy in blockchains and on AI agent products: selective disclosure, private eligibility checks, and hands-on reviews of agent tools I installed and tested.
 
-These notes are my own product work, written while studying Midnight and other privacy networks in 2026. They are independent notes, not official documents of any project.
+These notes are my own product work from 2026, based on public documentation and on products I tested myself. They are independent notes, not official documents of any project.
 
 ## What is here
 
@@ -11,6 +11,8 @@ These notes are my own product work, written while studying Midnight and other p
 | [selective-disclosure/mps-0043-product-view.md](selective-disclosure/mps-0043-product-view.md) | A product view of MPS-0043 (disclosure to a chosen party): the problem, who has it, the gap and how other networks handle it. |
 | [selective-disclosure/zama-fhevm-note.md](selective-disclosure/zama-fhevm-note.md) | The same problem mapped to Zama's fhEVM access control. |
 | [selective-disclosure/aztec-note.md](selective-disclosure/aztec-note.md) | The same problem mapped to Aztec's viewing keys and note delivery. |
+| [ai-agents/hermes-agent-first-run.md](ai-agents/hermes-agent-first-run.md) | First-run review of Hermes Agent: onboarding, tool fallbacks, trace visibility and permissions. |
+| [ai-agents/kyberswap-ai-agent-hub.pdf](ai-agents/kyberswap-ai-agent-hub.pdf) | Review of KyberSwap's AI Agent Hub: MCP server tested from local and hosted agents, with a competitor benchmark. |
 | [eligibility-check/use-case.md](eligibility-check/use-case.md) | A use case: a trading venue confirms a user is of legal age and not in a restricted country, without seeing their documents. |
 | [eligibility-check/contracts](eligibility-check/contracts) | Two small Compact contracts I wrote to compare circuit sizes, plus what I measured on Midnight's Preview network. |
 
