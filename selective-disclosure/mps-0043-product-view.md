@@ -59,7 +59,7 @@ So the first product decision is priority, before any design.
 
 ## 8. How others handle it (first pass)
 
-- **Zcash:** the same coarse, whole-account viewing key.
+- **Zcash:** the same coarse, whole-account viewing key, permanent once shared. A one-payment proof (ZIP 311) is specified but still a draft and not implemented for Orchard. See [zcash-note.md](zcash-note.md).
 - **Aztec:** the incoming viewing key is also coarse: it covers every note the account receives, in every app, and cannot be rotated. A contract can deliver a copy of one note to a chosen party, such as an auditor, but the developer decides this when the note is created and the copy is permanent. See [aztec-note.md](aztec-note.md).
 - **Zama:** user decryption can be delegated with an expiry date and revoked, but a delegation covers a whole contract, and direct access grants are permanent. See [zama-fhevm-note.md](zama-fhevm-note.md).
 
